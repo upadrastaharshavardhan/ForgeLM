@@ -1,5 +1,8 @@
 # 🔥 ForgeLM
 
+<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/2b7fb7ef-7a73-4638-8e24-f7724d61dd01" />
+
+
 ### **A Local AI Fine-Tuning & Model Intelligence Workbench**
 
 > **Fine-tune. Serve. Chat. Observe. Understand.**
@@ -1279,3 +1282,6 @@ If ForgeLM helps you experiment with local language models:
 **Train locally. Understand deeply. Build freely.**
 
 </p>
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1e6d6a24-c3df-42b5-9dad-90467155d94a" />
