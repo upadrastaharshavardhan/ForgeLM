@@ -271,6 +271,16 @@ It handles:
 - Embedding projection artifacts
 - LoRA weight-delta artifacts
 
+<img width="1211" height="675" alt="train3" src="https://github.com/user-attachments/assets/23d2a1dc-02f5-4052-be39-e1cd81cbc3f3" />
+
+<img width="1393" height="648" alt="train4" src="https://github.com/user-attachments/assets/d21e7247-6cb1-4da3-9bd7-f574bdf1c835" />
+
+<img width="1235" height="668" alt="train5" src="https://github.com/user-attachments/assets/c2241b77-bb9b-447a-8a58-cf34038eba90" />
+
+<img width="1231" height="665" alt="train8" src="https://github.com/user-attachments/assets/d6a00933-0da1-4a09-a5b4-7fa2df35e9eb" />
+
+<img width="1211" height="675" alt="train3" src="https://github.com/user-attachments/assets/6a52eca5-6862-489c-a786-cca16f4a577f" />
+
 ---
 
 ## 2. `forgelm_serve.py`
@@ -285,6 +295,16 @@ Powered by:
 - PEFT
 
 It provides an **OpenAI-compatible API surface**, allowing applications to communicate with the locally hosted model using familiar API patterns.
+
+<img width="1396" height="650" alt="train2" src="https://github.com/user-attachments/assets/b0a744b3-9423-4cb9-8918-60fcf550afc5" />
+
+<img width="1866" height="1075" alt="train1" src="https://github.com/user-attachments/assets/a9533703-be4d-4338-99d0-082e2d17024d" />
+
+<img width="1231" height="665" alt="train8" src="https://github.com/user-attachments/assets/8823fbd2-e1b2-4e5e-ab83-31671c58ed79" />
+
+<img width="1217" height="393" alt="ui" src="https://github.com/user-attachments/assets/9455d5f2-a398-4b3b-8982-711698a8098c" />
+
+<img width="1225" height="663" alt="ui log" src="https://github.com/user-attachments/assets/4a45b482-4dde-424d-99bb-da75e80754f1" />
 
 ---
 
@@ -302,6 +322,9 @@ There is:
 Simply open the HTML file.
 
 The dashboard communicates with the local API over `localhost`.
+
+<img width="201" height="195" alt="image" src="https://github.com/user-attachments/assets/ea6d18a2-8575-4998-a2a2-dbebdcae6e8f" />
+
 
 ---
 
@@ -339,6 +362,12 @@ The Chat interface provides:
 └──────────────────────────────────────────────┘
 ```
 
+<img width="1914" height="899" alt="ui4" src="https://github.com/user-attachments/assets/dd99d7ab-2a06-4364-b692-0660b4dce933" />
+
+<img width="1914" height="895" alt="ui5" src="https://github.com/user-attachments/assets/e910c573-0321-4107-9a9e-45596bdded52" />
+
+<img width="1920" height="852" alt="ui7" src="https://github.com/user-attachments/assets/062d55d7-286e-4921-b7f3-b5ea24d6d367" />
+
 ---
 
 # 📈 2. Training
@@ -356,6 +385,12 @@ It includes:
 - Weight-delta visualization
 
 Instead of treating training as a black box, ForgeLM exposes the generated run artifacts directly.
+
+<img width="1911" height="903" alt="ui2" src="https://github.com/user-attachments/assets/9721e722-f564-4312-8763-0e3c1e2e1902" />
+
+<img width="1908" height="903" alt="ui3" src="https://github.com/user-attachments/assets/6f9a3c52-1dbb-475c-b525-b008995a4738" />
+
+<img width="1912" height="895" alt="ui3 1" src="https://github.com/user-attachments/assets/1fd6b8e0-ec54-4594-b27b-dccc46fbfe8f" />
 
 ---
 
@@ -409,6 +444,8 @@ Performance
 ```
 
 The dashboard polls runtime information while it remains open.
+
+<img width="1913" height="899" alt="ui6" src="https://github.com/user-attachments/assets/0a0284e0-577e-4ec4-94f7-fb29ce3b5c11" />
 
 ---
 
