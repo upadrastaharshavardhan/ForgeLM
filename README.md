@@ -30,7 +30,12 @@
 > </p>
 
 
-##   **forgelm_ui.html** -->  **index.html**
+## 🔄 GitHub Pages Entry File
+
+**`forgelm_ui.html` → `index.html`**
+
+> For GitHub Pages compatibility, the main UI file has been renamed from **`forgelm_ui.html`** to **`index.html`**. GitHub Pages automatically serves `index.html` as the default entry page.
+> 
 ---
 
 ## 🌌 What Is ForgeLM?
